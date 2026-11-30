@@ -8,15 +8,15 @@
 
 <br/><br/>
 
-<a href="https://share.google/BK5THlbHawYuK4azg">
+<a href="https://share.google/KVNmCfx0ZcUV5cQHV">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_NOW-FF006E?style=for-the-badge&logo=harmonyos&logoColor=white&labelColor=8338EC" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/BK5THlbHawYuK4azg">
+<a href="https://share.google/KVNmCfx0ZcUV5cQHV">
   <img src="https://img.shields.io/badge/📱_DEVICE_SUPPORT-3A86FF?style=for-the-badge&logo=android&logoColor=white&labelColor=023E8A" height="50"/>
 </a>
 &nbsp;
-<a href="https://share.google/BK5THlbHawYuK4azg">
+<a href="https://share.google/KVNmCfx0ZcUV5cQHV">
   <img src="https://img.shields.io/badge/📖_FULL_GUIDE-FB5607?style=for-the-badge&logo=readthedocs&logoColor=white&labelColor=C1121F" height="50"/>
 </a>
 
@@ -255,7 +255,7 @@ Open an issue on the GitHub repository with your **device model**, **HarmonyOS v
 
 <div align="center">
 
-<a href="https://share.google/BK5THlbHawYuK4azg">
+<a href="https://share.google/KVNmCfx0ZcUV5cQHV">
   <img src="https://img.shields.io/badge/⬇️_DOWNLOAD_GTA_5_MOBILE-FF006E?style=for-the-badge&logo=harmonyos&logoColor=white&labelColor=8338EC" height="55"/>
 </a>
 
